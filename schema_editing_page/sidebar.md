@@ -20,7 +20,7 @@ The user also has the option to check if a certain functional dependency is vali
 
 In the menu option ***Possible Foreign Keys*** the user can create a foreign key, based on the metanome results of found inclusion dependencies.  
 The option ***Suggest Foreign Key*** allows the user to check if a foreign key can be created between two tables or if there are violating tuples in the database.  
-***Dismissed Foreign Keys*** lists all foreign keys that are not displayed in the canvas at the moment (depends on the mode you're in, see [modes](../schema_editing_page.md)).  
+***Dismissed Foreign Keys*** lists all foreign keys that are not displayed in the canvas at the moment (depends on the mode you're in, see [modes](modes)).  
 Joins can then be done using the ***J*** button in the middle of the arrows displayed in the schema graph.  
 
 4. Table Editing  
