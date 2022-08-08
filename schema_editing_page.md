@@ -1,6 +1,6 @@
 # Schema editing page
 
-![](./images/schema_editing_page.PNG)
+![](https://github.com/SchweizerischeBundesbahnen/BCNFStar/blob/main/documentation/images/schema_editing_page.PNG)
 
 The schema editing page allows you to view the imported schema and to transform it.  
 Supporting you is a [side bar](./schema_editing_page/sidebar.md) providing different features.  
