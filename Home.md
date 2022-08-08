@@ -2,8 +2,8 @@
 
 The tool consists basically of two essential pages:  
 
-1. The [start page](start_page.md)
-2. The [schema editing page](schema_editing_page.md)  
+1. The [start page](start_page)
+2. The [schema editing page](schema_editing_page)  
 
 The first one allows you to import tables from a database that you have previously connected to the tool (see [Setup](https://github.com/SchweizerischeBundesbahnen/BCNFStar#setup)). Furthermore you can run different data profiling algorithms to detect functional or inclusion dependencies (see [Metanome](Metanome)).  
 
