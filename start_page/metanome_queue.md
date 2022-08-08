@@ -1,6 +1,6 @@
 # Metanome queue
 
-![](../images/metanome_queue.PNG)  
+![](https://github.com/SchweizerischeBundesbahnen/BCNFStar/blob/main/documentation/images/metanome_queue.PNG)  
 
 For queing the [metanome](metanome) jobs to be run, i.e. the HyFD algorithm for detecting functional dependencies, we use [Redis](https://redis.io/) (see [Setup](https://github.com/SchweizerischeBundesbahnen/BCNFStar#setup)).  
 
