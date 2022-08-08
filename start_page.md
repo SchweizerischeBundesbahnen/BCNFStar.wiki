@@ -1,7 +1,7 @@
 # Start Page
 
 When starting the application you should encounter a screen similar to this:  
-![](./images/start_page.PNG)  
+![](https://github.com/SchweizerischeBundesbahnen/BCNFStar/blob/main/documentation/images/start_page.PNG)  
 
 At the top there is a tab bar with options Home, Metanome queue and Metanome results.
 
