@@ -1,6 +1,6 @@
 # Metanome results
 
-![](../images/metanome_results.PNG)  
+![](https://github.com/SchweizerischeBundesbahnen/BCNFStar/blob/main/documentation/images/metanome_results.PNG)  
 
 The ***Metanome results*** tab allows you to view all saved results of a [metanome](metanome.md) run.  
 The configuration and the algorithm are shown, together with when and on which tables the algorithm has been run.  
