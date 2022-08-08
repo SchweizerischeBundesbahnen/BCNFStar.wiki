@@ -3,7 +3,7 @@
 ![](https://github.com/SchweizerischeBundesbahnen/BCNFStar/blob/main/documentation/images/schema_editing_page.PNG)
 
 The schema editing page allows you to view the imported schema and to transform it.  
-Supporting you is a [side bar](./schema_editing_page/sidebar.md) providing different features.  
+Supporting you is a [side bar](side_bar) providing different features.  
 Also, above the canvas is a menu with six buttons:  
 
 - The first button ***Reset view*** relocates the canvas to the top left corner of the set of tables.  
